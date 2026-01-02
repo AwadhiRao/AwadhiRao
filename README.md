@@ -1,4 +1,4 @@
-<h1 align="left">Hi 👋 I am Awadhi Rao and I'm a  from India</h1>
+<h1 align="left">Hi 👋 I am Awadhi Rao and </h1>
 
 ###
     
