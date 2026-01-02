@@ -41,7 +41,7 @@
   <img width="20" />
   <img src="https://skillicons.dev/icons?i=github" height="55" alt="github logo"  />
   <img width="20" />
-  <img src="https://skillicons.dev/icons?i=vscode" height="55" alt="vscode logo"  />
+
 </div>
 
 ###
