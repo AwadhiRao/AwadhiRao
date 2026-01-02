@@ -11,7 +11,7 @@
 
 - 🔭 I’m currently working on **Python projects, data structures and web fundamentals**
 
-- 🌱 I’m currently learning **Currently learning by building real-world Python and web projects**
+- 🌱 I’m **Currently learning by building real-world Python and web projects**
 
 - 👯 I’m looking to collaborate on **Building Practical Software Projects**
 
